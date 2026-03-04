@@ -1,0 +1,9 @@
+# Node/Web
+node_modules/
+dist/
+.env
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini

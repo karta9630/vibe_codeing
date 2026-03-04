@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>個人簡介 - 姓名</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">姓名</div>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="themeToggle" aria-label="切換主題">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-photo" aria-hidden="true">
+        <!-- simple SVG avatar placeholder -->
+        <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+          <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#6C5CE7"/><stop offset="1" stop-color="#00B894"/></linearGradient></defs>
+          <circle cx="60" cy="60" r="58" fill="url(#g)"/>
+          <g fill="#fff">
+            <circle cx="60" cy="46" r="18"/>
+            <path d="M30 94c6-14 20-22 30-22s24 8 30 22z"/>
+          </g>
+        </svg>
+      </div>
+      <div class="hero-content">
+        <h1>姓名</h1>
+        <p class="lead">前端工程師 / 全端開發者 — 熱衷於設計乾淨、易維護的網頁與使用者體驗。</p>
+        <p class="meta">目前居住地 • 可遠端工作 • 可用英文/中文溝通</p>
+        <div class="hero-cta">
+          <a class="btn" href="#contact">聯絡我</a>
+          <a class="btn ghost" href="#projects">作品集</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container section">
+      <h2>關於我</h2>
+      <p>簡短自我介紹：介紹你的專業背景、主要技術、工作風格與你在專案中的角色。建議 3~5 行，讓訪客快速理解你的重點。</p>
+    </section>
+
+    <section id="skills" class="container section">
+      <h2>專業技能</h2>
+      <div class="skills-grid">
+        <div class="skill">
+          <div class="skill-head"><strong>HTML &amp; CSS</strong><span>90%</span></div>
+          <div class="bar"><div class="bar-fill" data-level="90"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><strong>JavaScript</strong><span>85%</span></div>
+          <div class="bar"><div class="bar-fill" data-level="85"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><strong>React / Vue</strong><span>80%</span></div>
+          <div class="bar"><div class="bar-fill" data-level="80"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><strong>Node.js / Backend</strong><span>70%</span></div>
+          <div class="bar"><div class="bar-fill" data-level="70"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="container section">
+      <h2>作品集</h2>
+      <div class="projects-grid">
+        <article class="card">
+          <h3>專案一</h3>
+          <p>簡短描述專案目的、技術與你在其中的貢獻。</p>
+        </article>
+        <article class="card">
+          <h3>專案二</h3>
+          <p>簡短描述專案目的、技術與你在其中的貢獻。</p>
+        </article>
+        <article class="card">
+          <h3>專案三</h3>
+          <p>簡短描述專案目的、技術與你在其中的貢獻。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="container section contact-section">
+      <h2>聯絡我</h2>
+      <form id="contactForm" class="contact-form">
+        <label>姓名<input type="text" name="name" required></label>
+        <label>電子郵件<input type="email" name="email" required></label>
+        <label>內容<textarea name="message" rows="6" required></textarea></label>
+        <div class="form-actions">
+          <button type="submit" class="btn">送出</button>
+          <button type="reset" class="btn ghost">重填</button>
+        </div>
+        <p id="formMsg" class="form-msg" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 姓名</div>
+      <div class="social">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
